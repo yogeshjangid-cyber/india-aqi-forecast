@@ -1,0 +1,3 @@
+# keep the model and data files byte for byte
+models/* -text
+data/* -text
